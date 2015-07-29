@@ -21,6 +21,8 @@ Following languages are currently available:
 
 To add language edit the .alias file:
 
+    # function __dash {
+    # ....
     # if [ $var == "{language}" ] ; then prefix="dash://"$var: ; fi
 
 Open Dash preferences > Docsets. There you will find the name of the need to register you. 
