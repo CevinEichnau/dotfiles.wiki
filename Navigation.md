@@ -2,6 +2,9 @@
 
 Type following commands
 
+    # .. // Navigate back
+
+All Navigate aliases:
 
     # alias ..="cd .."
     # alias ...="cd ../.."
