@@ -1,6 +1,10 @@
 Welcome to the "Cevin's dotfiles" wiki!
 ===
 
+Aliase
+---
+[Wiki Aliase](https://github.com/CevinEichnau/dotfiles/wiki/Aliase)
+
 Funktions JIRA
 ---
 [Wiki Jira Funktions](https://github.com/CevinEichnau/dotfiles/wiki/Jira)
