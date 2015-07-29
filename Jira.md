@@ -1,3 +1,5 @@
+[Back](https://github.com/CevinEichnau/dotfiles/wiki)
+
 Type following commands
 
 Create new Bug:
