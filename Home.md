@@ -21,5 +21,9 @@ Navigation
 ---
 [Wiki Navigation](https://github.com/CevinEichnau/dotfiles/wiki/Navigation)
 
+List files and directories (ls) 
+---
+[Wiki List files and directories](https://github.com/CevinEichnau/dotfiles/wiki/List-files-and-directories)
+
 
 ## more wiki coming soon
