@@ -17,5 +17,9 @@ SVN & Git
 ---
 [Wiki SVN & Git](https://github.com/CevinEichnau/dotfiles/wiki/SVN-&-Git)
 
+Navigation
+---
+[Wiki Navigation](https://github.com/CevinEichnau/dotfiles/wiki/Navigation)
+
 
 ## more wiki coming soon
