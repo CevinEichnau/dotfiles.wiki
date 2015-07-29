@@ -23,7 +23,7 @@ To add language edit the .alias file:
 
     # function __dash {
     # ....
-    # if [ $var == "{language}" ] ; then prefix="dash://"$var: ; fi
+    # if [ $var == "{language}" ] ; then prefix="dash://"$var: ; fi // replace {language}
 
 Open Dash preferences > Docsets. There you will find the name of the need to register you. 
 
