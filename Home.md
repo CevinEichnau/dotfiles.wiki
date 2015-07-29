@@ -3,4 +3,4 @@ Welcome to the "Cevin's dotfiles" wiki!
 
 Funktions JIRA
 ---
-[GitHub](https://github.com/)
+[Wiki Jira Funtions](https://github.com/CevinEichnau/dotfiles/wiki/Jira)
