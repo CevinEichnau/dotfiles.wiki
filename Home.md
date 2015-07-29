@@ -1,6 +1,9 @@
 Welcome to the "Cevin's dotfiles" wiki!
 ===
 
+There are so many aliase and funtions that I can not be documented.
+So happy to look yourself purely
+
 Aliase
 ---
 [Wiki Aliase](https://github.com/CevinEichnau/dotfiles/wiki/Aliase)
