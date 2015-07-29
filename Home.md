@@ -8,3 +8,7 @@ Funktions JIRA
 Funktions Dash
 ---
 [Wiki Dash Funktions](https://github.com/CevinEichnau/dotfiles/wiki/Dash)
+
+SVN & Git
+---
+[Wiki SVN & Git](https://github.com/CevinEichnau/dotfiles/wiki/SVN-&-Git)
